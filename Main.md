@@ -14,5 +14,8 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
      * 형식: 클래스이름  변수명  = new 클래스이름() 
      * 예) Scanner scan = new Scanner(System.in)
 
+## 자바02
+* 조건문
+
 
 
